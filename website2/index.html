@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wander With Me</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="travel.jpg" alt="Travel Logo">
+      <div>Wander With Me</div>
+    </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about">About Me</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-buttons">
+      <button class="btn">Book Now</button>
+      <button class="btn" onclick="location.href='#contact'">Contact Us</button>
+    </div>
+  </header>
+
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Your Next Adventure Awaits...</h1>
+      <p>Discover breathtaking destinations and unforgettable experiences with Wander With Me.</p>
+      <a href="#destinations"><button class="btn large">Start Exploring</button></a>
+    </div>
+  </section>
+
+
+  <section class="destinations" id="destinations">
+    <h2>Top Destinations</h2>
+    <div class="destinations-grid">
+      <div class="destination-card">
+        <img src="paris.jpg" alt="Paris">
+        <h3>Paris</h3>
+        <p>The city of lights, romance, and croissants.</p>
+      </div>
+      <div class="destination-card">
+        <img src="bali.jpg" alt="Bali">
+        <h3>Bali</h3>
+        <p>Experience tropical beaches and vibrant culture.</p>
+      </div>
+      <div class="destination-card">
+        <img src="japan.jpg" alt="Japan">
+        <h3>Japan</h3>
+        <p>Where tradition meets the future. Explore Tokyo and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="form-section" id="blog">
+    <h2>Our Travel Blog</h2>
+    <p>Coming Soon! Stay tuned for exciting travel stories and guides.</p>
+  </section>
+
+
+  <section class="form-section" id="contact">
+    <h2>Get Travel Updates</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  
+  <section class="form-section" id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate traveler and storyteller. I created Wander With Me to inspire people to explore the world, one destination at a time. Join me on this exciting journey!</p>
+  </section>
+
+
+<footer class="footer" id="contact">
+  <div class="footer-content">
+    <h3>Wander With Me</h3>
+    <p>Designed and Developed by Aditi Snehadeep Kulkarni</p>
+    <p>Contact: +91-9423107974</p>
+    <a href="telto:9423107974">Call Us</a>
+    <p>Email: aditikulkarni2219@gmail.com</p>
+    <a href="mailto:aditikulkarni2219@gmail.com">Mail us</a>
+    
+  <div class="footer-bottom">
+    <p>&copy; 2025 Wander With Me. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
